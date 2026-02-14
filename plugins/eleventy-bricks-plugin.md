@@ -16,8 +16,6 @@ description: A modular toolkit offering automatically injected favicons for
   streamlines 11ty development by managing all essential dependencies through a
   single, maintainable package, also powering Sveleven starter.
 ---
-
-
 A collection of helpful utilities and filters for Eleventy (11ty) including:
 
 **⚡️ Zero-Config-ish Experience**: You can symlink a pre-configured `eleventy.config.js`  to get best-practice defaults (Markdown-it anchors, YAML support, TOC, etc.) or just use it as a standard plugin.
@@ -37,3 +35,5 @@ A collection of helpful utilities and filters for Eleventy (11ty) including:
 * `attr_set`  & `attr_concat` : Easily manipulate objects and arrays inside `.njk`  or `.liquid`  templates without needing custom shortcodes.
 * `merge` : A clean way to combine configuration objects or arrays directly in your templates.
 * *and more:* *<https://github.com/anydigital/eleventy-bricks#filters>*
+
+**A﻿ living example:** <https://github.com/anydigital/sveleven>
